@@ -1,8 +1,8 @@
-# Public snapshot of tick-market
+# tick-market
 
-This repository is a source snapshot of [Yashraj Jain's tick-market](https://github.com/yashrajjain726/tick-market). Original implementation and documentation are by the upstream authors. Joseph Ukeje imported this copy without upstream Git history on 8 November 2026; this import does not claim original authorship or upstream contributions.
+This repository includes code from [Yashraj Jain's tick-market](https://github.com/yashrajjain726/tick-market). Original implementation and documentation are credited to the upstream authors.
 
-No licence file was present in the upstream snapshot. This copy does not grant additional rights or change the upstream licensing status.
+No licence file was present in the upstream source. This copy does not grant additional rights or change the upstream licensing status.
 
 ---
 
